@@ -1,0 +1,39 @@
+/* Penyesuaian kecil di atas Bootstrap 5: aksen hijau, gaya flat */
+:root {
+    --bs-primary: #047857;
+    --bs-primary-rgb: 4, 120, 87;
+    --bs-link-color: #047857;
+    --bs-link-color-rgb: 4, 120, 87;
+    --bs-link-hover-color: #065f46;
+    --bs-link-hover-color-rgb: 6, 95, 70;
+    --bs-body-bg: #fafaf9;
+    --bs-border-color: #e7e5e4;
+    --bs-border-radius: .7rem;
+    --bs-border-radius-lg: .9rem;
+}
+body { font-size: 1rem; }
+.navbar-lms { background: #065f46; }
+.btn { font-weight: 600; }
+.btn-primary {
+    --bs-btn-bg: #047857; --bs-btn-border-color: #047857;
+    --bs-btn-hover-bg: #065f46; --bs-btn-hover-border-color: #065f46;
+    --bs-btn-active-bg: #064e3b; --bs-btn-active-border-color: #064e3b;
+    --bs-btn-disabled-bg: #047857; --bs-btn-disabled-border-color: #047857;
+}
+.btn-outline-primary {
+    --bs-btn-color: #047857; --bs-btn-border-color: #047857;
+    --bs-btn-hover-bg: #047857; --bs-btn-hover-border-color: #047857;
+    --bs-btn-active-bg: #065f46; --bs-btn-active-border-color: #065f46;
+}
+.card { border-color: #e7e5e4; border-radius: 1rem; overflow: hidden; }
+.card-header { background: #fff; font-weight: 600; }
+.card-link { transition: border-color .15s; }
+.card-link:hover { border-color: #047857; }
+.form-control, .form-select { padding: .6rem .85rem; }
+.form-control:focus, .form-select:focus {
+    border-color: #059669; box-shadow: 0 0 0 .2rem rgba(5, 150, 105, .15);
+}
+.navbar-lms .nav-link { color: rgba(255, 255, 255, .8); }
+.navbar-lms .nav-link:hover, .navbar-lms .nav-link.active { color: #fff; }
+.navbar-lms .nav-link.active { font-weight: 600; text-decoration: underline; text-underline-offset: 8px; text-decoration-thickness: 2px; }
+.tip { background: #ecfdf5; border: 1px solid #a7f3d0; color: #064e3b; border-radius: .7rem; padding: .75rem 1rem; font-size: .95rem; }
